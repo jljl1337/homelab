@@ -1,6 +1,6 @@
 services:
   homeassistant:
-    image: docker.io/linuxserver/homeassistant:2026.12.0
+    image: docker.io/linuxserver/homeassistant:2026.12.2
     container_name: homelab-homeassistant
     restart: unless-stopped
     devices:

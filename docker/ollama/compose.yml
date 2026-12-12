@@ -1,6 +1,6 @@
 services:
   ollama:
-    image: docker.io/ollama/ollama:0.40.21
+    image: docker.io/ollama/ollama:0.40.22
     container_name: homelab-ollama
     restart: unless-stopped
     user: ${PUID}:${PGID}
