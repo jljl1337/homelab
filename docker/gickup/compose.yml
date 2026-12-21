@@ -1,6 +1,6 @@
 services:
   gickup:
-    image: docker.io/buddyspencer/gickup:0.10.47
+    image: docker.io/buddyspencer/gickup:0.10.48
     container_name: homelab-gickup
     restart: unless-stopped
     user: ${PUID}:${PGID}
