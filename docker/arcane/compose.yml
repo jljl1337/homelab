@@ -1,6 +1,6 @@
 services:
   arcane:
-    image: ghcr.io/getarcaneapp/manager:v3.4.2
+    image: ghcr.io/getarcaneapp/manager:v3.5.0
     container_name: homelab-arcane
     restart: unless-stopped
     cgroup: host
