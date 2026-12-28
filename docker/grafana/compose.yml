@@ -1,6 +1,6 @@
 services:
   grafana:
-    image: docker.io/grafana/grafana:13.4.0
+    image: docker.io/grafana/grafana:13.4.1
     container_name: homelab-grafana
     restart: unless-stopped
     user: ${PUID}:${PGID}
@@ -40,7 +40,7 @@ services:
       - "traefik.http.services.prometheus.loadbalancer.server.port=9090"
 
   cadvisor:
-    image: ghcr.io/google/cadvisor:v0.61.1
+    image: ghcr.io/google/cadvisor:v0.62.0
     container_name: homelab-cadvisor
     restart: unless-stopped
     privileged: true

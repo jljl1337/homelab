@@ -1,6 +1,6 @@
 services:
   gluetun:
-    image: docker.io/qmcgaw/gluetun:v3.41.3
+    image: docker.io/qmcgaw/gluetun:v3.41.4
     container_name: homelab-gluetun
     restart: unless-stopped
     cap_add:
@@ -32,7 +32,7 @@ services:
       - traefik.http.services.qbittorrent.loadbalancer.server.port=8080
 
   qbittorrent:
-    image: docker.io/linuxserver/qbittorrent:5.3.1
+    image: docker.io/linuxserver/qbittorrent:5.3.2
     container_name: homelab-qbittorrent
     restart: unless-stopped
     network_mode: service:gluetun
